@@ -16,7 +16,7 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 74px;
+  scroll-padding-top: 90px;
 }
 body {
   margin: 0;
@@ -45,35 +45,35 @@ main>section>.scroll {
   z-index: 4;
 }
 
-/* Subtle ambient silk motes */
+/* Ambient rose petals */
 .petal-layer {
   position: fixed;
   z-index: 1;
   inset: 0;
   overflow: hidden;
   pointer-events: none;
-  opacity: .42;
+  opacity: .88;
   mix-blend-mode: multiply;
 }
 .rose-petal {
   position: absolute;
   top: -12vh;
-  width: var(--petal-size, 11px);
-  height: var(--petal-tall, 17px);
-  border-radius: 100% 10% 100% 10%;
-  background: radial-gradient(circle at 35% 35%, #f4c6cf, #cf7a8f 70%, transparent 100%);
-  opacity: .55;
-  filter: blur(1px);
+  width: var(--petal-size, 14px);
+  height: var(--petal-tall, 21px);
+  border-radius: 90% 10% 85% 15%;
+  background: linear-gradient(145deg, #f5a3b6 0%, #d9587a 58%, #9e2d4f 100%);
+  opacity: .68;
+  box-shadow: inset 1px 1px 3px rgba(255, 232, 238, .6), 0 3px 8px rgba(138, 38, 67, .16);
   transform: rotate(35deg);
-  animation: petal-fall var(--petal-time, 24s) linear var(--petal-delay, 0s) infinite;
+  animation: petal-fall var(--petal-time, 22s) linear var(--petal-delay, 0s) infinite;
 }
 .rose-petal:nth-child(2n) {
-  background: radial-gradient(circle at 35% 35%, #f2d4c2, #cfa07e 70%, transparent 100%);
-  opacity: .42;
+  background: linear-gradient(145deg, #f7bcc4, #d66d82 60%, #ad3a59);
+  opacity: .56;
 }
 .rose-petal:nth-child(3n) {
-  filter: blur(1.6px);
-  opacity: .32;
+  filter: blur(.6px);
+  opacity: .44;
 }
 @keyframes petal-fall {
   0% {
@@ -220,24 +220,30 @@ footer .brand-logo-wordmark {
   writing-mode: vertical-rl;
 }
 .mobile-head.site-header {
-  position: sticky;
+  position: fixed;
   z-index: 35;
-  top: 0;
+  top: 10px;
+  left: 50%;
   display: flex;
+  width: calc(100% - 24px);
+  max-width: 1240px;
   min-height: 54px;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 6px 16px;
-  border-bottom: 1px solid transparent;
-  background: linear-gradient(130deg, #f8e7e9, #f4dce1 65%, #f6dfe3);
-  transition: background .28s, border-color .28s, box-shadow .28s, backdrop-filter .28s;
+  padding: 6px 14px 6px 16px;
+  border: 1px solid rgba(212, 174, 185, .88);
+  border-radius: 999px;
+  background: rgba(251, 240, 242, .9);
+  box-shadow: 0 10px 26px rgba(74, 27, 48, .10), inset 0 1px rgba(255, 255, 255, .72);
+  backdrop-filter: blur(16px);
+  transform: translateX(-50%);
+  transition: background .28s, border-color .28s, box-shadow .28s;
 }
 .mobile-head.site-header.is-scrolled {
-  border-bottom-color: var(--line);
-  background: rgba(247, 227, 231, .97);
-  box-shadow: 0 7px 20px #73243a12;
-  backdrop-filter: blur(14px);
+  border-color: rgba(196, 148, 162, .92);
+  background: rgba(250, 236, 239, .96);
+  box-shadow: 0 14px 34px rgba(74, 27, 48, .15), inset 0 1px rgba(255, 255, 255, .78);
 }
 .desktop-nav, .header-actions {
   display: none;
@@ -281,7 +287,7 @@ footer .brand-logo-wordmark {
 .scrim {
   position: fixed;
   z-index: 28;
-  inset: 54px 0 0;
+  inset: 0;
   display: none;
   background: #261c1a66;
 }
@@ -1897,16 +1903,21 @@ body.subpage {
   min-height: 100vh;
 }
 .subpage-header {
-  position: relative;
-  z-index: 5;
+  position: sticky;
+  z-index: 25;
+  top: 12px;
   display: flex;
-  min-height: 64px;
+  width: min(1240px, calc(100% - 28px));
+  min-height: 60px;
   align-items: center;
   justify-content: space-between;
-  padding: 8px clamp(22px, 7vw, 112px);
-  border-bottom: 1px solid #b9788a2b;
-  background: #f8e8e8b8;
-  backdrop-filter: blur(12px);
+  margin: 12px auto 0;
+  padding: 6px 22px;
+  border: 1px solid rgba(212, 174, 185, .88);
+  border-radius: 999px;
+  background: rgba(251, 240, 242, .9);
+  box-shadow: 0 12px 30px rgba(74, 27, 48, .10), inset 0 1px rgba(255, 255, 255, .72);
+  backdrop-filter: blur(16px);
 }
 .subpage-back, .demo-back-link {
   color: var(--wine-deep);
@@ -2019,22 +2030,25 @@ body.subpage {
   }
   .mobile-head.site-header {
     position: fixed;
-    inset: 0 0 auto;
+    top: 14px;
+    left: 50%;
     display: grid;
-    min-height: 64px;
+    width: min(1240px, calc(100% - 40px));
+    min-height: 60px;
     grid-template-columns: auto 1fr auto;
-    gap: clamp(22px, 3vw, 56px);
-    padding: 0 clamp(30px, 8.5vw, 156px);
-    border-bottom-color: transparent;
-    background: transparent;
-    box-shadow: none;
-    backdrop-filter: none;
+    gap: clamp(18px, 2.6vw, 44px);
+    padding: 6px 14px 6px 20px;
+    border: 1px solid rgba(212, 174, 185, .86);
+    border-radius: 999px;
+    background: rgba(251, 240, 242, .88);
+    box-shadow: 0 12px 32px rgba(74, 27, 48, .10), inset 0 1px rgba(255, 255, 255, .75);
+    backdrop-filter: blur(16px);
+    transform: translateX(-50%);
   }
   .mobile-head.site-header.is-scrolled {
-    border-bottom-color: var(--line);
-    background: rgba(247, 227, 231, .96);
-    box-shadow: 0 8px 25px #73243a12;
-    backdrop-filter: blur(16px);
+    border-color: rgba(196, 148, 162, .92);
+    background: rgba(250, 236, 239, .96);
+    box-shadow: 0 16px 38px rgba(74, 27, 48, .15), inset 0 1px rgba(255, 255, 255, .8);
   }
   .mobile-head.site-header .brand {
     gap: 10px;
@@ -2128,16 +2142,16 @@ body.subpage {
     display: none !important;
   }
   .hero {
-    padding-top: 120px;
+    padding-top: 112px;
   }
 }
 
 /* Narrow desktop */
 @media (max-width: 1180px) and (min-width: 1000px) {
   .mobile-head.site-header {
-    gap: 18px;
-    padding-right: 28px;
-    padding-left: 28px;
+    width: calc(100% - 32px);
+    gap: 16px;
+    padding: 6px 12px 6px 16px;
   }
   .desktop-nav {
     gap: 18px;
@@ -2177,8 +2191,9 @@ body.subpage {
 /* Tablet */
 @media (max-width: 999px) {
   .mobile-head.site-header {
-    padding-right: clamp(16px, 3vw, 28px);
-    padding-left: clamp(16px, 3vw, 28px);
+    top: 12px;
+    width: calc(100% - 28px);
+    padding: 6px 14px 6px 18px;
   }
   .sidebar {
     display: flex;
@@ -2219,12 +2234,11 @@ body.subpage {
 /* Tablet layout */
 @media (min-width: 761px) and (max-width: 999px) {
   .mobile-head.site-header {
-    min-height: 58px;
-    padding-right: 28px;
-    padding-left: 28px;
+    min-height: 56px;
+    padding: 6px 16px 6px 20px;
   }
   .scrim {
-    inset: 58px 0 0;
+    inset: 0;
   }
   .hero, .section {
     padding-right: 36px;
@@ -2234,7 +2248,7 @@ body.subpage {
     min-height: auto;
     grid-template-columns: .95fr 1.05fr;
     gap: 24px;
-    padding-top: 72px;
+    padding-top: 98px;
     padding-bottom: 76px;
   }
   .hero h1 {
@@ -2303,11 +2317,13 @@ body.subpage {
 /* Mobile */
 @media (max-width: 760px) {
   html {
-    scroll-padding-top: 60px;
+    scroll-padding-top: 76px;
   }
   .mobile-head.site-header {
-    min-height: 54px;
-    padding: 6px 20px;
+    top: 10px;
+    width: calc(100% - 22px);
+    min-height: 50px;
+    padding: 5px 12px 5px 16px;
   }
   .brand {
     gap: 7px;
@@ -2327,7 +2343,7 @@ body.subpage {
     min-height: auto;
     grid-template-columns: 1fr;
     gap: 24px;
-    padding-top: 32px;
+    padding-top: 84px;
     padding-bottom: 52px;
   }
   .hero-art {
@@ -2640,8 +2656,11 @@ body.subpage {
     font-size: 11px;
   }
   .subpage-header {
-    min-height: 54px;
-    padding: 6px 20px;
+    top: 10px;
+    width: calc(100% - 22px);
+    min-height: 50px;
+    margin-top: 10px;
+    padding: 5px 16px;
   }
   .subpage-header .brand-logo-icon {
     width: 28px;
