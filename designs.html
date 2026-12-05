@@ -7,7 +7,7 @@
   <title>Explore Designs — Bandhan Blooms</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="512x512" href="assets/bandhan-blooms-icon.png">
   <link rel="apple-touch-icon" href="assets/bandhan-blooms-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -15,18 +15,30 @@
 <body class="subpage">
   <div class="petal-layer" aria-hidden="true"></div>
 
-  <!-- Page header -->
+  <!-- Floating page header -->
   <header class="subpage-header">
     <a class="brand" href="index.html" aria-label="Bandhan Blooms home"><img class="brand-logo-icon" src="assets/bandhan-blooms-icon.png" alt=""><img class="brand-logo-wordmark" src="assets/bandhan-blooms-wordmark.png" alt="Bandhan Blooms"></a>
-    <a class="subpage-back" href="index.html#designs">Back to the home page</a>
+    <div class="subpage-nav-links">
+      <a class="subpage-back" href="share.html">Guest Link Maker</a>
+      <a class="subpage-back" href="index.html#designs">Back to Home</a>
+    </div>
   </header>
 
   <!-- Design library -->
   <main class="gallery-main">
     <section class="gallery-intro">
       <p class="eyebrow"><b></b> THE DESIGN LIBRARY</p>
-      <h1>Find your kind<br>of <em>beautiful.</em></h1>
-      <p>Browse every invitation style and choose the one that feels like your celebration.</p>
+      <h1>Find your kind<br>of <em>celebration.</em></h1>
+      <p>Browse invitation styles across weddings, engagements, griha pravesh, namkaran, birthdays, pujas, and family milestones.</p>
+      <div class="occasion-filters" role="group" aria-label="Filter designs by occasion">
+        <button class="filter-pill active" type="button" data-occasion-filter="all">All Designs</button>
+        <button class="filter-pill" type="button" data-occasion-filter="shaadi">Shaadi</button>
+        <button class="filter-pill" type="button" data-occasion-filter="sagai">Sagai &amp; Roka</button>
+        <button class="filter-pill" type="button" data-occasion-filter="griha-pravesh">Griha Pravesh</button>
+        <button class="filter-pill" type="button" data-occasion-filter="celebrations">Namkaran &amp; Janamdin</button>
+        <button class="filter-pill" type="button" data-occasion-filter="devotional">Puja &amp; Tyohaar</button>
+        <button class="filter-pill" type="button" data-occasion-filter="milestones">Saalgirah &amp; Milestones</button>
+      </div>
     </section>
     <section class="all-designs" id="allDesignsGrid" aria-label="All invitation designs"></section>
   </main>
@@ -34,4 +46,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2d3da">
+  <title>Personalized Guest Link Maker — Bandhan Blooms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/bandhan-blooms-icon.png">
+  <link rel="apple-touch-icon" href="assets/bandhan-blooms-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="subpage">
+  <div class="petal-layer" aria-hidden="true"></div>
+
+  <!-- Floating page header -->
+  <header class="subpage-header">
+    <a class="brand" href="index.html" aria-label="Bandhan Blooms home"><img class="brand-logo-icon" src="assets/bandhan-blooms-icon.png" alt=""><img class="brand-logo-wordmark" src="assets/bandhan-blooms-wordmark.png" alt="Bandhan Blooms"></a>
+    <div class="subpage-nav-links">
+      <a class="subpage-back" href="designs.html">All designs</a>
+      <a class="subpage-back" href="index.html">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="share-main">
+    <section class="gallery-intro">
+      <p class="eyebrow"><b></b> PERSONALIZED GUEST LINKS</p>
+      <h1>Every guest gets<br><em>their own invite.</em></h1>
+      <p>Paste your family &amp; friends list, choose which ceremonies they are invited to, and share personalized WhatsApp links in seconds.</p>
+    </section>
+
+    <section class="share-layout" id="guestLinkMaker">
+      <form class="share-panel" onsubmit="return false;">
+        <div class="share-field">
+          <label for="shareDesign">Invitation Design</label>
+          <select id="shareDesign"></select>
+        </div>
+        <div class="share-two-col">
+          <div class="share-field">
+            <label for="shareCouple">Couple / Host Name</label>
+            <input id="shareCouple" type="text">
+          </div>
+          <div class="share-field">
+            <label for="shareDate">Date</label>
+            <input id="shareDate" type="text">
+          </div>
+        </div>
+        <div class="share-two-col">
+          <div class="share-field">
+            <label for="shareVenue">Venue &amp; City</label>
+            <input id="shareVenue" type="text">
+          </div>
+          <div class="share-field">
+            <label for="shareLang">Card Language</label>
+            <select id="shareLang">
+              <option value="en">English</option>
+              <option value="hi">हिंदी (Hindi)</option>
+            </select>
+          </div>
+        </div>
+        <div class="share-field">
+          <span class="share-label">Ceremonies visible on this batch</span>
+          <div class="share-events" id="shareEvents"></div>
+        </div>
+        <div class="share-field">
+          <div class="share-label-row">
+            <label for="shareGuests">Guest / Family Names (one per line)</label>
+            <button class="share-chip" type="button" data-sample-guests="Sharma Parivar|Bua ji & Phupha ji|Verma Uncle & Aunty|गुप्ता परिवार">Fill sample list</button>
+          </div>
+          <textarea id="shareGuests" rows="5">Sharma Parivar
+Bua ji &amp; Phupha ji
+Verma Uncle &amp; Aunty
+गुप्ता परिवार</textarea>
+        </div>
+        <button class="button dark share-submit" id="shareGenerate" type="button">Refresh Personalized Links</button>
+      </form>
+
+      <div class="share-results">
+        <h2>Ready-to-send guest links</h2>
+        <p class="share-results-sub">Each link opens the card addressed personally to that guest with only their selected functions.</p>
+        <div class="share-output" id="shareOutput"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
