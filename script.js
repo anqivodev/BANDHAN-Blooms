@@ -3,72 +3,132 @@ const templates = [
   {
     slug: "temple-archway",
     name: "Temple Archway",
-    category: "HINDU · TEMPLE · DESIGN",
-    image: "",
-    note: "Two souls, one beautiful journey."
+    category: "HINDU · HERITAGE · JAIPUR",
+    couple: "Aarav & Meera",
+    date: "14 NOV 2026",
+    venue: "Rambagh Palace, Jaipur",
+    accent: "#8f2438",
+    surface: "linear-gradient(165deg, #fff8eb 0%, #f5e2c2 100%)",
+    ink: "#4a1726",
+    gold: "#b9823a",
+    note: "Two souls, one timeless journey."
   },
   {
     slug: "marigold-arch",
     name: "Marigold Arch",
-    category: "RING · CEREMONY · VIBRANT",
-    image: "",
-    note: "A joyful beginning, wrapped in marigolds."
+    category: "HALDI · FESTIVE · UDAIPUR",
+    couple: "Kabir & Diya",
+    date: "22 NOV 2026",
+    venue: "Jagmandir Island, Udaipur",
+    accent: "#b45309",
+    surface: "linear-gradient(165deg, #fff9ec 0%, #fae3b4 100%)",
+    ink: "#4a2511",
+    gold: "#c67d1e",
+    note: "A sunlit celebration wrapped in marigolds."
   },
   {
     slug: "coastal-bloom",
     name: "Coastal Bloom Elegance",
-    category: "FLORAL · ROMANTIC · NEW",
-    image: "",
-    note: "Two souls bound by sacred vows."
+    category: "BOTANICAL · COASTAL · GOA",
+    couple: "Rohan & Ananya",
+    date: "05 DEC 2026",
+    venue: "Taj Fort Aguada, Goa",
+    accent: "#2d5f5d",
+    surface: "linear-gradient(165deg, #f9fbf9 0%, #e5efe9 100%)",
+    ink: "#1f3c3b",
+    gold: "#b38756",
+    note: "Salt air, soft blooms, and sacred vows."
   },
   {
     slug: "royal-mandap",
     name: "Royal Mandap Elegance",
-    category: "ROYAL · MANDAP · DESIGN",
-    image: "",
-    note: "A royal celebration, made personal."
+    category: "PALACE · MANDAP · JODHPUR",
+    couple: "Vikramaditya & Tara",
+    date: "12 DEC 2026",
+    venue: "Umaid Bhawan, Jodhpur",
+    accent: "#d8ae6e",
+    surface: "linear-gradient(165deg, #53172f 0%, #310d1b 100%)",
+    ink: "#faebd9",
+    gold: "#d8ae6e",
+    note: "A regal celebration, thoughtfully composed."
   },
   {
     slug: "rose-medallion",
     name: "Rose Medallion",
-    category: "RING · CEREMONY · MODERN",
-    image: "",
-    note: "A modern love, an unforgettable day."
+    category: "SANGEET · MODERN · MUMBAI",
+    couple: "Dev & Kavya",
+    date: "19 DEC 2026",
+    venue: "Taj Lands End, Mumbai",
+    accent: "#9e3357",
+    surface: "linear-gradient(165deg, #fdf3f5 0%, #f3d7df 100%)",
+    ink: "#431a29",
+    gold: "#b78459",
+    note: "Modern romance framed in heirloom rose."
   },
   {
     slug: "ivory-garden",
     name: "Ivory Garden",
-    category: "BOTANICAL · SOFT · TIMELESS",
-    image: "",
-    note: "A little garden, a lifetime of love."
+    category: "INTIMATE · GARDEN · MUSSOORIE",
+    couple: "Siddharth & Naina",
+    date: "09 JAN 2027",
+    venue: "Savoy Estate, Mussoorie",
+    accent: "#4e6146",
+    surface: "linear-gradient(165deg, #fcfaf4 0%, #ece8dc 100%)",
+    ink: "#2d3529",
+    gold: "#a78b5b",
+    note: "An intimate mountain garden gathering."
   },
   {
     slug: "saffron-vows",
     name: "Saffron Vows",
-    category: "HERITAGE · FESTIVE · BOLD",
-    image: "",
-    note: "Tradition, joy, and a promise forever."
+    category: "TRADITIONAL · VEDIC · VARANASI",
+    couple: "Arjun & Rhea",
+    date: "24 JAN 2027",
+    venue: "BrijRama Palace, Varanasi",
+    accent: "#9c341d",
+    surface: "linear-gradient(165deg, #fff5eb 0%, #f5d8bf 100%)",
+    ink: "#4b1b12",
+    gold: "#c2843a",
+    note: "Ancient rituals, warm brass, and quiet devotion."
   },
   {
     slug: "pearl-palace",
     name: "Pearl Palace",
-    category: "ROYAL · CLASSIC · ELEGANT",
-    image: "",
-    note: "An elegant beginning to your forever."
+    category: "NIZAMI · CLASSIC · HYDERABAD",
+    couple: "Vivaan & Ishita",
+    date: "06 FEB 2027",
+    venue: "Falaknuma Palace, Hyderabad",
+    accent: "#70533f",
+    surface: "linear-gradient(165deg, #fcfaf7 0%, #efe6db 100%)",
+    ink: "#3a2920",
+    gold: "#b89563",
+    note: "Lustrous ivory stationery for a grand evening."
   },
   {
     slug: "lotus-letter",
     name: "Lotus Letter",
-    category: "LOTUS · MINIMAL · SERENE",
-    image: "",
-    note: "A quiet, beautiful kind of forever."
+    category: "MINIMAL · SERENE · KERALA",
+    couple: "Pranav & Ira",
+    date: "18 FEB 2027",
+    venue: "Kumarakom Lake, Kerala",
+    accent: "#8e405b",
+    surface: "linear-gradient(165deg, #fdf6f8 0%, #f1dfe5 100%)",
+    ink: "#411d2b",
+    gold: "#ba8c65",
+    note: "Quiet letterpress charm on warm cotton paper."
   },
   {
     slug: "velvet-mehfil",
     name: "Velvet Mehfil",
-    category: "EVENING · CELEBRATION · ROYAL",
-    image: "",
-    note: "A night of love, laughter, and light."
+    category: "EVENING · RECEPTION · LUCKNOW",
+    couple: "Zayd & Noor",
+    date: "27 FEB 2027",
+    venue: "Taj Mahal, Lucknow",
+    accent: "#dfb978",
+    surface: "linear-gradient(165deg, #1b362d 0%, #10211c 100%)",
+    ink: "#f7eedf",
+    gold: "#dfb978",
+    note: "Candlelit music, poetry, and midnight florals."
   }
 ];
 
@@ -102,25 +162,53 @@ function waUrl(template) {
   return "https://wa.me/917248592132?text=" + encodeURIComponent(message);
 }
 
-// Phone image preview and reusable design card.
+// Phone invitation preview and reusable design card.
 function createPhonePreview(template) {
   const frame = node("div", "phone-frame");
   const screen = node("div", "phone-screen");
-  const photo = node("img", "template-photo");
-
-  photo.alt = "design here";
-  photo.loading = "lazy";
-  photo.decoding = "async";
 
   if (template.image) {
+    const photo = node("img", "template-photo");
+    photo.alt = template.name + " wedding invitation preview";
+    photo.loading = "lazy";
+    photo.decoding = "async";
     photo.src = template.image;
+    screen.appendChild(photo);
   } else {
-    photo.classList.add("is-empty");
-    screen.appendChild(node("span", "design-placeholder", "design here"));
+    const mock = node("div", "tpl-preview");
+    mock.style.setProperty("--tpl-surface", template.surface);
+    mock.style.setProperty("--tpl-ink", template.ink);
+    mock.style.setProperty("--tpl-accent", template.accent);
+    mock.style.setProperty("--tpl-gold", template.gold);
+
+    const arch = node("div", "tpl-arch");
+    const initials = template.couple
+      .split("&")
+      .map((part) => part.trim()[0])
+      .join(" & ");
+
+    arch.appendChild(node("span", "tpl-eyebrow", "SHUBH VIVAH"));
+    if (template.slug === "temple-archway") {
+      const crest = node("img", "tpl-crest");
+      crest.src = "assets/mandir-crest.png";
+      crest.alt = "";
+      crest.loading = "lazy";
+      arch.appendChild(crest);
+    } else {
+      arch.appendChild(node("span", "tpl-monogram", initials));
+    }
+    arch.append(
+      node("strong", "tpl-couple", template.couple),
+      node("span", "tpl-rule"),
+      node("span", "tpl-date", template.date),
+      node("span", "tpl-venue", template.venue),
+      node("span", "tpl-rsvp", "INVITATION · RSVP")
+    );
+    mock.appendChild(arch);
+    screen.appendChild(mock);
   }
 
   frame.appendChild(node("span", "phone-notch"));
-  screen.appendChild(photo);
   frame.appendChild(screen);
   return frame;
 }
@@ -210,31 +298,30 @@ if (navLinks.length && sections.length && "IntersectionObserver" in window) {
   sections.forEach((section) => observer.observe(section));
 }
 
-// Floating rose petals.
+// Subtle ambient rose-silk motes.
 const petalLayer = document.querySelector(".petal-layer");
 if (petalLayer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  for (let index = 0; index < 22; index += 1) {
+  for (let index = 0; index < 10; index += 1) {
     const petal = node("span", "rose-petal");
-    petal.style.left = ((index * 47) % 100) + "%";
-    petal.style.setProperty("--petal-size", (10 + (index % 5) * 2) + "px");
-    petal.style.setProperty("--petal-tall", (17 + (index % 6) * 2) + "px");
-    petal.style.setProperty("--petal-time", (16 + (index % 9) * 2) + "s");
-    petal.style.setProperty("--petal-delay", -((index * 1.7) % 23) + "s");
+    petal.style.left = ((index * 37 + 8) % 94) + "%";
+    petal.style.setProperty("--petal-size", (9 + (index % 4) * 2) + "px");
+    petal.style.setProperty("--petal-tall", (14 + (index % 4) * 2) + "px");
+    petal.style.setProperty("--petal-time", (22 + (index % 5) * 4) + "s");
+    petal.style.setProperty("--petal-delay", -((index * 2.9) % 24) + "s");
     petalLayer.appendChild(petal);
   }
 }
 
-// Home carousel controls.
-const designTrack = document.querySelector("#designTrack");
-if (designTrack) {
-  templates.forEach((template) => designTrack.appendChild(createTemplateCard(template)));
+// Shared horizontal carousel controls.
+function bindSlider(viewportSelector, prevSelector, nextSelector) {
+  const viewport = document.querySelector(viewportSelector);
+  const previous = document.querySelector(prevSelector);
+  const next = document.querySelector(nextSelector);
+  if (!viewport || !previous || !next) return;
 
-  const viewport = document.querySelector("#designViewport");
-  const previous = document.querySelector("#designPrev");
-  const next = document.querySelector("#designNext");
   const refreshControls = () => {
-    previous.disabled = viewport.scrollLeft <= 2;
-    next.disabled = viewport.scrollLeft >= viewport.scrollWidth - viewport.clientWidth - 2;
+    previous.disabled = viewport.scrollLeft <= 8;
+    next.disabled = viewport.scrollLeft >= viewport.scrollWidth - viewport.clientWidth - 8;
   };
 
   previous.addEventListener("click", () => viewport.scrollBy({ left: -viewport.clientWidth, behavior: "smooth" }));
@@ -243,6 +330,80 @@ if (designTrack) {
   window.addEventListener("resize", refreshControls);
   refreshControls();
 }
+
+// Home carousel controls.
+const designTrack = document.querySelector("#designTrack");
+if (designTrack) {
+  templates.forEach((template) => designTrack.appendChild(createTemplateCard(template)));
+  bindSlider("#designViewport", "#designPrev", "#designNext");
+}
+
+// Continuous full-width testimonial auto-scroll with pause on hover/focus/touch.
+(function initReviewAutoScroll() {
+  const viewport = document.querySelector("#reviewViewport");
+  const track = document.querySelector("#reviewTrack");
+  if (!viewport || !track) return;
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const originals = [...track.children];
+  if (!originals.length) return;
+
+  let firstClone = null;
+  originals.forEach((card, index) => {
+    const clone = card.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    if (index === 0) firstClone = clone;
+    track.appendChild(clone);
+  });
+
+  viewport.classList.add("is-auto");
+
+  let paused = false;
+  let manualUntil = 0;
+  let scrollPos = viewport.scrollLeft;
+  let lastTime = performance.now();
+
+  const getLoopWidth = () => (firstClone ? firstClone.offsetLeft - track.offsetLeft : track.scrollWidth / 2);
+
+  const pause = () => {
+    paused = true;
+  };
+  const resume = () => {
+    scrollPos = viewport.scrollLeft;
+    lastTime = performance.now();
+    paused = false;
+  };
+
+  viewport.addEventListener("mouseenter", pause);
+  viewport.addEventListener("mouseleave", resume);
+  viewport.addEventListener("focusin", pause);
+  viewport.addEventListener("focusout", resume);
+  viewport.addEventListener("touchstart", pause, { passive: true });
+  viewport.addEventListener("touchend", () => {
+    manualUntil = performance.now() + 1800;
+    resume();
+  }, { passive: true });
+
+  const tick = (now) => {
+    const dt = Math.min((now - lastTime) / 1000, 0.05);
+    lastTime = now;
+
+    if (!paused && now >= manualUntil && !document.hidden) {
+      const loopWidth = getLoopWidth();
+      if (loopWidth > 0) {
+        scrollPos += 40 * dt;
+        if (scrollPos >= loopWidth) scrollPos -= loopWidth;
+        viewport.scrollLeft = scrollPos;
+      }
+    } else if (now < manualUntil) {
+      scrollPos = viewport.scrollLeft;
+    }
+    window.requestAnimationFrame(tick);
+  };
+
+  window.requestAnimationFrame(tick);
+})();
 
 // Full design library page.
 const gallery = document.querySelector("#allDesignsGrid");
