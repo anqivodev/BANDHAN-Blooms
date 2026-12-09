@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2d3da">
+  <title>Invitation Journal &amp; Guides — Bandhan Blooms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/bandhan-blooms-icon.png">
+  <link rel="apple-touch-icon" href="assets/bandhan-blooms-icon.png">
+  <link rel="stylesheet" href="styles.css?v=16">
+</head>
+<body class="subpage">
+  <div class="petal-layer" aria-hidden="true"></div>
+
+  <header class="subpage-header">
+    <a class="brand" href="index.html" aria-label="Bandhan Blooms home"><img class="brand-logo-icon" src="assets/bandhan-blooms-icon.png" alt=""><img class="brand-logo-wordmark" src="assets/bandhan-blooms-wordmark.png" alt="Bandhan Blooms"></a>
+    <div class="subpage-nav-links">
+      <a class="subpage-back" href="designs.html">All Designs</a>
+      <a class="subpage-back" href="share.html">Guest Link Maker</a>
+      <a class="subpage-back" href="start.html">Order Builder</a>
+      <a class="subpage-back" href="index.html">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="blog-main">
+    <!-- Index View -->
+    <div id="blogIndexView">
+      <section class="blog-hero">
+        <p class="eyebrow"><span lang="hi">निमंत्रण की बातें</span> · THE STUDIO JOURNAL</p>
+        <h1>Invitation wording,<br>ideas and <em>guides.</em></h1>
+        <p class="blog-hero-sub">Thoughtful Hindi &amp; English invitation drafts, digital vs. print cost breakdowns, and warm WhatsApp hosting etiquette for every family milestone—from Griha Pravesh and Namkaran to Sagai and Shaadi.</p>
+        <div class="occasion-filters blog-filters" role="group" aria-label="Filter journal guides">
+          <button class="filter-pill active" type="button" data-blog-filter="all">All Guides</button>
+          <button class="filter-pill" type="button" data-blog-filter="e-invites">E-invites</button>
+          <button class="filter-pill" type="button" data-blog-filter="wording">Wording</button>
+          <button class="filter-pill" type="button" data-blog-filter="etiquette">Etiquette</button>
+          <button class="filter-pill" type="button" data-blog-filter="planning">Planning</button>
+        </div>
+      </section>
+
+      <div id="blogSectionsRoot" class="blog-sections"></div>
+
+      <section class="blog-bottom-cta">
+        <p class="eyebrow"><span lang="hi">शुभारंभ</span> · READY TO INVITE</p>
+        <h2>Tell us the occasion.<br>We will craft the <em>words &amp; design.</em></h2>
+        <p>Pick a ready invitation theme or configure every function in minutes—bilingual wording, family names, venue map pin, and personalized guest links included.</p>
+        <div class="blog-cta-actions">
+          <a class="legal-action-btn" href="start.html">Open Order Builder</a>
+          <a class="legal-action-btn legal-action-outline" href="designs.html">Explore All Designs</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Single Article Reader View -->
+    <article id="blogArticleView" class="blog-article-view" hidden>
+      <div class="blog-article-hero">
+        <div class="blog-breadcrumb">
+          <button type="button" class="blog-back-all" id="blogBackAllBtn">All Guides</button>
+          <span aria-hidden="true">/</span>
+          <span id="blogArticleCrumbCat">E-invites</span>
+        </div>
+        <p class="eyebrow" id="blogArticleEyebrow">E-INVITES</p>
+        <h1 id="blogArticleTitle">Guide Title</h1>
+        <p class="blog-article-lead" id="blogArticleLead"></p>
+        <p class="blog-article-meta" id="blogArticleMeta"></p>
+      </div>
+
+      <div class="blog-article-body" id="blogArticleBody"></div>
+
+      <div class="legal-footer-actions">
+        <button type="button" class="legal-action-btn legal-action-outline" id="blogBottomBackBtn">Back to All Guides</button>
+        <a class="legal-action-btn" href="start.html">Order This Style</a>
+        <a class="legal-action-btn legal-action-outline" href="index.html">Back to Home</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="bb-footer"></footer>
+
+  <script src="script.js?v=16"></script>
+</body>
+</html>

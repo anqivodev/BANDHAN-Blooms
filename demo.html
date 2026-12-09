@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="512x512" href="assets/bandhan-blooms-icon.png">
   <link rel="apple-touch-icon" href="assets/bandhan-blooms-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body class="subpage">
   <div class="petal-layer" aria-hidden="true"></div>
@@ -19,8 +19,10 @@
   <header class="subpage-header">
     <a class="brand" href="index.html" aria-label="Bandhan Blooms home"><img class="brand-logo-icon" src="assets/bandhan-blooms-icon.png" alt=""><img class="brand-logo-wordmark" src="assets/bandhan-blooms-wordmark.png" alt="Bandhan Blooms"></a>
     <div class="subpage-nav-links">
+      <a class="subpage-back" href="blog.html">Blog</a>
       <a class="subpage-back" href="share.html">Guest Link Maker</a>
       <a class="subpage-back" href="designs.html">All designs</a>
+      <a class="subpage-back" href="index.html">Back to Home</a>
     </div>
   </header>
 
@@ -41,7 +43,7 @@
       <div class="try-names-box" aria-label="Try this design with your names">
         <p class="try-names-title">Try with your names (live preview)</p>
         <div class="try-names-grid">
-          <label><span>Couple / Host Name</span><input id="tryCouple" type="text" placeholder="e.g. Aarav &amp; Meera"></label>
+          <label><span>Couple / Host Name</span><input id="tryCouple" type="text" placeholder="e.g. Sharma Family or Aarav &amp; Meera"></label>
           <label><span>Guest Name on Card</span><input id="tryGuest" type="text" placeholder="e.g. Sharma Parivar"></label>
           <label><span>Event Date</span><input id="tryDate" type="text" placeholder="e.g. 14 NOV 2026"></label>
           <label><span>Venue &amp; City</span><input id="tryVenue" type="text" placeholder="e.g. Rambagh Palace, Jaipur"></label>
@@ -61,6 +63,8 @@
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <footer class="bb-footer"></footer>
+
+  <script src="script.js?v=16"></script>
 </body>
 </html>
